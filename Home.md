@@ -22,8 +22,8 @@ Welcome to the qiuxinzhang wiki!
     * 腔镜倾斜的情况
     * 待研究的问题：腔镜并未平行，发生一定的转动，腔中可以稳定传播的激光模式有哪些？
 - 激光传播规律: 
-[Classical and Modern Optics.pdf](https://github.com/iontrapnet/-/pdf/Classical-and-Modern-Optics.pdf)
-- 光在腔的稳定条件:[矩阵光学应用谐振腔的应用](https://github.com/iontrapnet/-/pdf/矩阵光学应用谐振腔的应用.pdf)
-- 倾斜后的传播矩阵:[LINGO倾斜后的传播矩阵](https://github.com/iontrapnet/-/pdf/LINGO倾斜后的传播矩阵.pdf)
+[Classical and Modern Optics.pdf](https://www.iontrap.net/-/pdf/Classical-and-Modern-Optics.pdf)
+- 光在腔的稳定条件:[矩阵光学应用谐振腔的应用](https://www.iontrap.net/-/pdf/矩阵光学应用谐振腔的应用.pdf)
+- 倾斜后的传播矩阵:[LINGO倾斜后的传播矩阵](http://www.iontrap.net/-/pdf/LINGO倾斜后的传播矩阵.pdf)
 
 *以上2017年12月6号
