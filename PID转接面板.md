@@ -16,4 +16,4 @@ cooperator：siangzhang
 
 
 [源文件传送门](https://github.com/iontrapnet/-/tree/master/PCB/PID%20connecter)\\
-[面板使用说明书](https://github.com/iontrapnet/-/blob/master/doc/PID面板介绍.txt)
+[面板使用说明书](https://github.com/iontrapnet/-/blob/master/doc/PID面板.txt)
